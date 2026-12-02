@@ -1,9 +1,4 @@
-/*
- * Student Name: Meryem Belinay Sahin
- * Student ID: 23000456
- * Course: CMSE231 - Data Structures
- * Assignment #1
- */
+
 
 #include <stdio.h>
 #include <stdlib.h>
